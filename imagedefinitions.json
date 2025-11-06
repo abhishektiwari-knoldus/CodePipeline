@@ -1,6 +1,6 @@
 [
     {
       "name": "hello-world",
-      "imageUri": "803243354256.dkr.ecr.us-east-1.amazonaws.com/actions/testns/test"
+      "imageUri": "803243354256.dkr.ecr.us-east-1.amazonaws.com/testns/test"
     }
   ]
